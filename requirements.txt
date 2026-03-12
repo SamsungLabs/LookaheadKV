@@ -1,0 +1,7 @@
+transformers==4.51.3
+accelerate==1.12.0
+datasets==2.20.0
+torch==2.5.1
+jieba==0.42.1
+fuzzywuzzy==0.18.0
+rouge==1.0.1
